@@ -1,4 +1,12 @@
 # Navigace
-- [🏠 Home](Home)
-- [📚 Documentation](Documentation)
-  - [🖼️ Assets-Structure](Assets-Structure)
+<details>
+
+[🏠 Home](Home)
+
+</details>
+<details>
+<summary>Documentation</summary>
+
+- [🖼️ Assets-Structure](Assets-Structure)
+
+</details>
