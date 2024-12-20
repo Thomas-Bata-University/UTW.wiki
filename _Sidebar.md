@@ -6,4 +6,4 @@
 - Documentation
   - [Assets Structure](Assets-Structure)
   - Procedural Scripts
-    - [Road scripts](Procedural-Scripts/Road-Scripts)
+    - [Road scripts](Road-Scripts)
