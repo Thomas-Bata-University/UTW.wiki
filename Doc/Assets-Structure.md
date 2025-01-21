@@ -2,7 +2,7 @@ Here is folder structure of UTW
 
 ```mermaid
 graph LR 
-    classDef default fill#1d1d1d,stroke#fafafa,color#fafafa
+    classDef default fill:#1d1d1d,stroke:#fafafa,color:#fafafa
 
     %%subgraph Legenda
     %%    L1[Folder]
@@ -86,6 +86,6 @@ graph LR
     ThirdParty---PhysicsTankMaker[Physics Tank Maker]
     ThirdParty---TextMeshPro[TextMesh Pro]
 
-    classDef placeholder fill#bada55,stroke#1d1d1d,stroke-width4px,color#1d1d1d
+    classDef placeholder fill:#bada55,stroke:#1d1d1d,stroke-width:4px,color:#1d1d1d
     class StillMess,DevMess,UserName,L2 placeholder
 ```
